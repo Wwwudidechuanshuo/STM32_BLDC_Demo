@@ -1,0 +1,22 @@
+Objects/
+Listings/
+DebugConfig/
+
+# Keil user-specific files
+*.uvguix.*
+*.uvoptx
+
+# Build and intermediate files
+*.o
+*.d
+*.crf
+*.map
+*.axf
+*.lnp
+*.htm
+*.lst
+*.dep
+
+# OS/editor noise
+Thumbs.db
+Desktop.ini
